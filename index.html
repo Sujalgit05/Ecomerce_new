@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart - Electronics Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li class="company-name">ElectroMart</li>
+                <li><a href="#">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="cart">Cart: <span id="cart-count">0</span></li>
+                <li class="cart">Total price: <span id="total_price">0</span></li>
+            </ul>
+        </nav>
+    </header>
+    
+    
+    <section class="products" id="products">
+        <div class="product" data-price="499">
+            <img src="images\laptop.webp" alt="Laptop">
+            <h2>Laptop</h2>
+            <p>Powerful performance with the latest processors.</p>
+            <p>49999/-</p>
+            <button onclick="addToCart(49999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="299">
+            <img src="images\mobile.webp" alt="Smartphone">
+            <h2>Smartphone</h2>
+            <p>High-resolution display and excellent camera quality.</p>
+            <p>29999/-</p>
+            <button onclick="addToCart(29999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="99">
+            <img src="images\headphone.webp" alt="Headphones">
+            <h2>Headphones</h2>
+            <p>Crystal clear sound and noise cancellation.</p>
+            <p>999/-</p>
+            <button onclick="addToCart(999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="199">
+            <img src="images\tablet.webp" alt="Tablet">
+            <h2>Tablet</h2>
+            <p>Lightweight and perfect for entertainment on the go.</p>
+            <p>20999/-</p>
+            <button onclick="addToCart(20999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="150">
+            <img src="images\watch.webp" alt="Smartwatch">
+            <h2>Smartwatch</h2>
+            <p>Track your fitness and notifications on the go.</p>
+            <p>1599/-</p>
+            <button onclick="addToCart(1599)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="50">
+            <img src="images\speaker.webp" alt="Bluetooth Speaker">
+            <h2>Bluetooth Speaker</h2>
+            <p>Portable speaker with excellent bass and long battery life.</p>
+            <p>5099/-</p>
+            <button onclick="addToCart(5099)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="120">
+            <img src="images\gaming_console.webp" alt="Gaming Console">
+            <h2>Gaming Console</h2>
+            <p>Experience next-gen gaming with high-speed performance.</p>
+            <p>12999/-</p>
+            <button onclick="addToCart(12999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="75">
+            <img src="images\vr_headset.webp" alt="VR Headset">
+            <h2>VR Headset</h2>
+            <p>Immerse yourself in virtual reality experiences.</p>
+            <p>7599/-</p>
+            <button onclick="addToCart(7599)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="180">
+            <img src="images\camera.webp" alt="Digital Camera">
+            <h2>Digital Camera</h2>
+            <p>Capture stunning photos with high-resolution imaging.</p>
+            <p>12999/-</p>
+            <button onclick="addToCart(12999)">Add to Cart</button>
+        </div>
+        <div class="product" data-price="90">
+            <img src="images\wifi.webp" alt="Wi-Fi Router">
+            <h2>Wi-Fi Router</h2>
+            <p>High-speed internet connectivity for seamless browsing.</p>
+            <p>999/-</p>
+            <button onclick="addToCart(999)">Add to Cart</button>
+        </div>
+    </section>
+    
+    <footer id="contact">
+        <p>Contact us at: support@electromart.com</p>
+    </footer>
+
+    <script>
+        let cartCount = 0;
+        let total=0;
+        function addToCart(price) {
+            cartCount++;
+            total= total + price;
+            document.getElementById('cart-count').innerText = cartCount;
+            document.getElementById('total_price').innerText = total;
+            alert('Item added to cart!');
+        }
+    </script>
+</body>
+</html>
